@@ -1,5 +1,3 @@
-# Vue 3 + Vite
+<h1><em> Administración de Pacientes con Vue.js 3</em></h1>
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
-
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+Este proyecto es una aplicación web de administración de pacientes, desarrollada con Vue.js 3, basada en el aprendizaje del curso "Vue.js 3 - La guía completa" de Juan Pablo de la Torre en Udemy. La aplicación permite gestionar de manera eficiente registros de pacientes, incluyendo funcionalidades para crear, editar, eliminar y visualizar información del paciente.
